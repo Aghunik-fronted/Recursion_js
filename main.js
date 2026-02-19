@@ -57,3 +57,13 @@ function simpleDigit(c, number = 2) {
 
 console.log(simpleDigit(13)); 
 console.log(simpleDigit(8)); 
+
+
+function Fibonacci(m) {
+    if ( m< 3) {
+        return 1;
+    }
+    return Fibonacci(m - 1) + Fibonacci(m - 2);
+}
+
+console.log(Fibonacci(7));
